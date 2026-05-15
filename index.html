@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Lumira OS | The Future of Creative Workflow</title>
+    <meta name="description" content="Download Lumira OS, the next-generation creative operating system. Fast, intuitive, and built for modern creators.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="container">
+        <section class="hero-content">
+            <span class="version-tag">Version 2.4.0 Now Available</span>
+            <h1>Design without<br>boundaries.</h1>
+            <p>Lumira OS redefines how you create, collaborate, and deploy. Experience the speed of a native environment with the flexibility of the cloud.</p>
+            
+            <div class="app-mockup">
+                <div class="mockup-ui">
+                    <div class="mockup-header">
+                        <div class="dot dot-red"></div>
+                        <div class="dot dot-yellow"></div>
+                        <div class="dot dot-green"></div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="sidebar"></div>
+                        <div class="main-view">
+                            <div class="skeleton skeleton-title"></div>
+                            <div class="skeleton skeleton-text"></div>
+                            <div class="skeleton skeleton-box"></div>
+                            <div class="skeleton skeleton-text" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="download-section">
+            <div class="download-card">
+                <div style="margin-bottom: 2rem;">
+                    <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">Ready to upgrade?</h2>
+                    <p style="color: var(--text-dim);">Download Lumira for your platform and start creating in minutes.</p>
+                </div>
+
+                <div class="download-options">
+                    <button id="downloadBtn" class="btn-download">
+                        <i class="fab fa-apple"></i>
+                        <span>Download for macOS</span>
+                    </button>
+                    
+                    <p style="text-align: center; font-size: 0.875rem; color: var(--text-dim);">
+                        Universal Binary (Intel & Apple Silicon)
+                    </p>
+
+                    <div class="other-platforms">
+                        <div class="platform-icon" title="Windows">
+                            <i class="fab fa-windows fa-lg"></i>
+                        </div>
+                        <div class="platform-icon" title="Linux">
+                            <i class="fab fa-linux fa-lg"></i>
+                        </div>
+                        <div class="platform-icon" title="Web Version">
+                            <i class="fas fa-globe fa-lg"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <i class="fas fa-shield-alt" style="color: var(--secondary);"></i>
+                        <span style="font-size: 0.875rem; color: var(--text-dim);">Verified & Secure Download</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <i class="fas fa-bolt" style="color: #FFD60A;"></i>
+                        <span style="font-size: 0.875rem; color: var(--text-dim);">High-speed Mirror Servers</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Download Modal -->
+    <div id="downloadModal" class="modal-overlay">
+        <div class="modal-content">
+            <div id="loadingState">
+                <div class="loading-spinner"></div>
+                <h2 style="margin-bottom: 1rem;">Preparing Download...</h2>
+                <p style="color: var(--text-dim);">We're optimizing the package for your system. This will only take a moment.</p>
+            </div>
+            <div id="successState" style="display: none;">
+                <i class="fas fa-check-circle success-icon" style="display: block;"></i>
+                <h2 style="margin-bottom: 1rem;">Download Started!</h2>
+                <p style="color: var(--text-dim); margin-bottom: 2rem;">If your download didn't start automatically, <a href="#" style="color: var(--primary);">click here to retry.</a></p>
+                <button id="closeModal" class="btn-download" style="background: transparent; border: 1px solid var(--glass-border); box-shadow: none;">
+                    Got it
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
